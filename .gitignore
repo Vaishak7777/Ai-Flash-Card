@@ -1,0 +1,33 @@
+# Secrets & Keys
+openai_key.txt
+.env
+.env.*
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+build/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+coverage/
+
+# OS/System files
+.DS_Store
+Thumbs.db
